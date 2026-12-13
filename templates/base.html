@@ -44,7 +44,7 @@
 <main id="main">
 {% block main %}{% endblock %}
 {% if ads %}<div class="wrap"><div class="ad ad--superbanner" data-ad="superbanner" role="complementary" aria-label="Advertisement"></div><div class="ad ad--mbanner" data-ad="mbanner" role="complementary" aria-label="Advertisement"></div></div>{% endif %}
-</main>
+{% if path in ['/', '/weekly-planner.html', '/monthly-calendar.html', '/daily-planner.html'] %}<section class="wrap" data-print-card="printablejoylab"><h2>Want the full 2027 set?</h2><p>Get all 111 pages in four editions. Choose A4 or US Letter, then a Sunday or Monday start. The individual tools remain free.</p><p><small>ZIP · One-time purchase including VAT. Austrian billing address only.</small></p><p><a class="btn" href="https://www.adstern.com/druck.php?produkt=planner&amp;lang=en">The 2027 Planner · €4.90</a></p></section>{% endif %}</main>
 <footer class="foot"><div class="wrap">
   <div class="foot-brand"><strong>Printable Joy Lab</strong><p>Free, customizable printables – planners, calendars, trackers and paper. Made in Vienna. Updated {{ updated }}.</p></div>
   <nav aria-label="Templates"><strong>Templates</strong>{% for t in tools[:7] %}<a href="/{{ t.slug }}.html">{{ t.name }}</a>{% endfor %}</nav>
