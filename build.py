@@ -146,7 +146,7 @@ def main():
 
     write("imprint.html", "page.html", title="Imprint | Printable Joy Lab", description="Legal notice for Printable Joy Lab.", h1="Imprint", ads=False, robots="noindex,follow", active="",
           body=f"""<h2>Media owner and service provider</h2>
-<p><strong>AdStern – Agentur für digitales Marketing</strong><br>Johannes Peter<br>Seilerstätte 8<br>1010 Wien<br>Austria</p>
+<p><strong>AdStern – Strategie. Kreation. Digitale Ideen.</strong><br>Johannes Peter<br>Seilerstätte 8<br>1010 Wien<br>Austria</p>
 <p><a href="mailto:office@adstern.com">office@adstern.com</a></p>
 <h2>Business details</h2><dl><dt><strong>Business activity</strong></dt><dd>Advertising agency</dd>
 <dt><strong>VAT identification number</strong></dt><dd>ATU54682507</dd>
